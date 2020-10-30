@@ -5,7 +5,7 @@
 # FDI Factura din AVI actioneza fiscal
 # SCF - Storno Comanda Furnizor
 # Posibilitatea de validare pozitii
-# 
+# Posibilitatea de a modifica in nomenclator locatie;denumire 
 
 
 
