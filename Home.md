@@ -47,6 +47,7 @@ Rol	                     Abreviere
 
 * Agentul introduce Contracte /termen de plata / limita credit / pe grupe/ forma de plata
 * Obligativitatea de vanzare la UM2
+* Ofertare cu specificatii de pret si de stoc. --> CMD --> NCA --> SCD --> FCD
 
 
 
