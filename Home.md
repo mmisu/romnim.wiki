@@ -11,6 +11,7 @@ Rol	                     Abreviere
 * Achizitii               	ACH
 * Receptie               	RCP
 * Info -- Produs echivalent sau atasate (componenta)
+* Info -- Stoc minim
 
 
 
