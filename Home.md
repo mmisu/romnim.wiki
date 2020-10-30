@@ -41,6 +41,7 @@ Rol	                     Abreviere
 * Notificari scadente
 
 * Agentul introduce Contracte /termen de plata / limita credit / pe grupe/ forma de plata
+* Obligativitatea de vanzare la UM2
 
 
 
