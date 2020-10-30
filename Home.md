@@ -13,7 +13,8 @@ Rol	                     Abreviere
 * Info -- Produs echivalent sau atasate (componenta)
 * Info -- Stoc minim
 * Afisare doar pretul de vanzare, nu si pretul de stoc
-
+* Agentul propune pret oferta pt produsele care nu sunt pe stoc (cu text aferent)
+  cei de la achizitii confirma sau modofica pret oferta
 
 
 
