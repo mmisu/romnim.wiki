@@ -53,7 +53,7 @@ Rol	                     Abreviere
 * Ofertare cu specificatii de pret si de stoc. --> CMD --> NCA --> SCD --> FCD
 * articol.coda se va depune locatia din nomeprod de la grupa locatie
 * stoc.seriaprod = lot+articol.coda+document.part_dator
-
+* Scanner pentru receptie
 
 
 
