@@ -15,6 +15,8 @@ Rol	                     Abreviere
 * Afisare doar pretul de vanzare, nu si pretul de stoc
 * Agentul propune pret oferta pt produsele care nu sunt pe stoc (cu text aferent)
   cei de la achizitii confirma sau modofica pret oferta
+* Gestiune de defecte , gestiune de tranzit, gestiune de diferente plus, gestiune diferente minus 
+* In nomeprod se trece grupa gama cu categoriile gama gucenta, pcs, eol 
 
 
 
