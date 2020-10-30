@@ -5,8 +5,7 @@ Rol	                     Abreviere
 * COORDONATOR              	COO       	
 * Facturist                	FCT       	
 * MAGAZIONER               	MAG       	
-* Oaspete                  	GST       	
-* SEF SERVICE              	SES       	
+* Oaspete                  	GST       	      	
 * Supervizor               	ADM       	
 * Utilizator               	USR
 * Achizitii               	ACH
