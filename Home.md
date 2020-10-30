@@ -40,6 +40,8 @@ Rol	                     Abreviere
 
 * Notificari scadente
 
+* Contracte /termen de plata / limita credit / pe grupe/ forma de plata
+
 
 
 
