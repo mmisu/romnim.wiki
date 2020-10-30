@@ -9,6 +9,9 @@ Rol	                     Abreviere
 * SEF SERVICE              	SES       	
 * Supervizor               	ADM       	
 * Utilizator               	USR
+* Achizitii               	ACH
+
+
   
  
     	
@@ -30,7 +33,7 @@ Rol	                     Abreviere
 ### PLAJA CHITANTA=SA0001-9999
 ### Plata facturi in ordinea vechimii FIFO
 
-
+### OFR - Oferta cu detalii depre stoc si cu termene de aprov/grupe
 
 
 
