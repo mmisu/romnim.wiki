@@ -9,6 +9,8 @@ Rol	                     Abreviere
 * Supervizor               	ADM       	
 * Utilizator               	USR
 * Achizitii               	ACH
+* Receptie               	RCP
+
 
 
   
