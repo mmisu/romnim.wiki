@@ -36,6 +36,8 @@ Rol	                     Abreviere
 ### OFR - Oferta cu detalii depre stoc si cu termene de aprov/grupe
 
 
+ALERTA Atentionari STOC MINIM / 
+
 
 
 
