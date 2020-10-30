@@ -10,6 +10,7 @@ Rol	                     Abreviere
 * Utilizator               	USR
 * Achizitii               	ACH
 * Receptie               	RCP
+* Info -- Produs echivalent sau atasate (componenta)
 
 
 
