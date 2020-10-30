@@ -12,6 +12,8 @@ Rol	                     Abreviere
 * Receptie               	RCP
 * Info -- Produs echivalent sau atasate (componenta)
 * Info -- Stoc minim
+* Afisare doar pretul de vanzare, nu si pretul de stoc
+
 
 
 
