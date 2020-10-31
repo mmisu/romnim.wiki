@@ -39,6 +39,8 @@ Statusul NCA-urilor
 * Agentul propune pret oferta pt produsele care nu sunt pe stoc (cu text aferent)
   cei de la achizitii confirma sau modofica pret oferta
 * Gestiune de defecte , gestiune de tranzit, gestiune de diferente plus, gestiune diferente minus 
+* Verificare NCA-uri si validarea lor de catre Achizitii 
+* Pozitiile NCA-urilor se pot anula prin alt document APD - Anulare pozitii document NCA
 
 * In nomeprod se trece grupa gama cu categoriile gama curenta, pcs, eol 
 *
