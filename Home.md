@@ -43,7 +43,12 @@ Statusul NCA-urilor
 * Pozitiile NCA-urilor se pot anula prin alt document APD - Anulare pozitii document NCA
 
 * In nomeprod se trece grupa gama cu categoriile gama curenta, pcs, eol 
-*
+* Fluxul de livrare a comenzilor
+1. Se pregateste pentru livrare pe baza de Aviz De Insotire aferent facturii
+2. Se listeaza cod de bare aferent facturii
+3. Se accepta incarcarea de catre sofer
+
+
 
 
   
