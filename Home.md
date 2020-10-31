@@ -2,14 +2,37 @@
 Rol	                     Abreviere	
 * Administrator grup       	ADG       	
 * Agent                    	AGT       	
-* COORDONATOR              	COO       	
+* Logistica              	LOG       	
 * Facturist                	FCT       	
-* MAGAZIONER               	MAG       	
-* Oaspete                  	GST       	      	
+* Magazioner               	MAG       	
+* Sef Departament               GST       	      	
 * Supervizor               	ADM       	
 * Utilizator               	USR
 * Achizitii               	ACH
+  Cerere de pret pentru produsele de tip PCS
+  Depasire stoc minim
 * Receptie               	RCP
+* Vanzare Magazin               VMG
+* Contabilitate                 ACC
+  Pot modifica cantitati din CMD
+
+* Alerte Agent
+* Aprobari de preturi de vanzare de la 
+
+* Statusul comenzilor
+1. Inregistrata
+2. Procesata - Alerta pentru facturare
+3. Facturata 
+4. Incarcata
+5. Livrata
+6. Returnata total
+6. Returanat Partial
+7. Inchisa
+
+Statusul NCA-urilor
+
+
+
 * Info -- Produs echivalent sau atasate (componenta)
 * Info -- Stoc minim
 * Afisare doar pretul de vanzare, nu si pretul de stoc
@@ -18,7 +41,7 @@ Rol	                     Abreviere
 * Gestiune de defecte , gestiune de tranzit, gestiune de diferente plus, gestiune diferente minus 
 
 * In nomeprod se trece grupa gama cu categoriile gama curenta, pcs, eol 
-
+*
 
 
   
