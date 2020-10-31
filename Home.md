@@ -66,6 +66,12 @@ Statusul NCA-urilor
 * Jurnal de atentionari zilnice si aprobari (APB)
 * Solicitare produs nou ( nu exista in nomenclator - (SPN) )
 * Documentul este preluat de un user de la Achizitii
+* Documente de stornare FDC --> AVizStorno (AVS) --> Factura Vanzare Storno (FVS)
+* Documente Garantii ACF-Aiz Garantie catre Furnizor (Factura)
+* Documente Garantii ADF-Aiz Intrare Garantie de la furnizor Furnizor ( Factura)
+
+
+
 
 * Seriile documentelor vor avea initialele userilor  si plajele de numere
 * PLAJA CHITANTA=SA0001-9999
